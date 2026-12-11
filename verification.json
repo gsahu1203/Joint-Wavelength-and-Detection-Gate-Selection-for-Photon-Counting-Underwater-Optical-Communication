@@ -1,0 +1,21 @@
+{
+  "unique_primary_scenes": 8704,
+  "cases_NNLS": 240,
+  "nnls_max_coefficient_difference": 2.7200464103316335e-15,
+  "statevector_max_difference": 4.996003610813204e-16,
+  "gradient_check_abs_max": {
+    "hybrid": 1.652304959520734e-10,
+    "dense": 4.899085581655527e-10,
+    "fourier": 2.9673774548655274e-10,
+    "separable": 2.4161450618009894e-10
+  },
+  "pmf_max_normalization_error": 2.220446049250313e-15,
+  "bit_audit_count": 28311552,
+  "bit_audit_max_z": 1.0483654724744036,
+  "bit_audit_max_abs_ber_difference": 0.00021899710730788335,
+  "six_history_check": {
+    "mean_abs_ber_difference": 7.824663821313869e-08,
+    "max_abs_ber_difference": 8.884277954424036e-06,
+    "largest_remote_photons": 0.09913232293573469
+  }
+}
